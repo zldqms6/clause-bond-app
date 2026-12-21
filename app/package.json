@@ -1,0 +1,20 @@
+{
+  "name": "clause-bond-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "live-run": "tsx scripts/live_run.ts"
+  },
+  "dependencies": {
+    "genlayer-js": "^2.2.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.0"
+  }
+}
