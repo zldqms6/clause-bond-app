@@ -1,0 +1,342 @@
+{
+  "network": "studionet",
+  "contract": "0xAa0C15b776901C44d56bfcca11734c2864BF4808",
+  "ends_at": 1823734970,
+  "rows": [
+    {
+      "label": "refused: not on the baseline",
+      "id": -1,
+      "txs": [
+        {
+          "fn": "post",
+          "args": [
+            "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+            "HIP-3 perps have 2x fees and the same rebates.",
+            "20261206093407",
+            "1823734970",
+            "50000000000000000"
+          ],
+          "ok": false,
+          "hash": "0x10225ee7d3e1f0242a1c76c6a7577f23b908b9a21a4ff8e69aebc3a7a73d765d",
+          "votes": [
+            "AGREE",
+            "AGREE",
+            "IDLE",
+            "IDLE",
+            "AGREE"
+          ],
+          "code": "ERROR",
+          "message": "[EXPECTED] the clause is not on the baseline capture word for word"
+        }
+      ],
+      "done": 1
+    },
+    {
+      "label": "hip3-2x-fees",
+      "id": 1,
+      "txs": [
+        {
+          "fn": "post",
+          "args": [
+            "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+            "HIP-3 perps have 2x fees and the same rebates.",
+            "20251027063256",
+            "1823734970",
+            "50000000000000000"
+          ],
+          "ok": true,
+          "hash": "0x7b9f5fca599fb345b2460043874685a65264f42bce18de7252dfecfe5c3466f0",
+          "votes": [
+            "IDLE",
+            "IDLE",
+            "AGREE",
+            "AGREE",
+            "AGREE"
+          ],
+          "returned": "{\"baseline_digest\":\"FHYBYE7SXDA3DWEJZSYYRO2HFCK42R7N\"\"baseline_sha1\":\"RW7ZODPRSIROZEL5JOV2ONP63ASWL7GQ\"\"ends_at\":1823734970\"id\":1}"
+        },
+        {
+          "fn": "challenge",
+          "args": [
+            "1",
+            "20260415154841"
+          ],
+          "ok": true,
+          "hash": "0xdaab7e27822099d5771f762952df2b5239625c22f76ebb7d0da50e377b455735",
+          "votes": [
+            "AGREE",
+            "DISAGREE",
+            "IDLE",
+            "AGREE",
+            "AGREE"
+          ],
+          "returned": "{\"broken\":true\"capture\":\"20260415154841\"\"how\":\"llm\"\"id\":1\"paid_to_challenger\":550000000000000000\"quote\":\"For each user, there is one fee tier across all assets, including perps, HIP-3 perps, and spot. When growth mode is activated for an HIP-3 perp, protocol fees, rebates, volume contributions, and L1 user rate limit contributions are reduced by 90%.\"\"state\":\"broken\"\"verdict\":\"CHANGED\"}"
+        }
+      ],
+      "done": 2,
+      "bond": {
+        "id": 1,
+        "issuer": "0x02BEcd35A0fb8213ddbABf0a237A9783Dea90FDD",
+        "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+        "clause": "HIP-3 perps have 2x fees and the same rebates.",
+        "context": " $25M in volume.\nMaker rebates are paid out continuously on each trade directly to the trading wallet. Users can claim referral rewards from the Referrals page.\nThere are separate fee schedules for perps vs spot. Perps and spot volume will be counted together to determine your fee tier, and spot volume will count double toward your fee tier. i.e., (14d weighted volume) = (14d perps volume) + 2 * (14d spot volume) .\nThere is one fee tier across all assets, including perps, HIP-3 perps, and spot. HIP-3 perps have 2x fees and the same rebates.\nSpot pairs between two spot quote assets have 80% lower taker fees, maker rebates, and user volume contribution.\nAligned quote assets benefit from 20% lower taker fees, 50% better maker rebates, and 20% more volume contribution toward fee tiers.\nPerps fee tiers\nBase rate\nDiamond\nPlatinum\nGold\nSilver\nBronze\nWood\nTier\n14d weighted volume ($)\nTaker\nMaker\nTaker\nMaker\nTaker\nMaker\nTaker\nMaker\nTaker\nMaker\nTaker\nMaker\nTaker\nMaker\n0\n0.045%\n0.015%\n0.0270%\n0.0090%\n0.0315%\n0.0105%\n0.0360%\n0.0120%\n0.0383%\n0",
+        "baseline_ts": "20251027063256",
+        "baseline_digest": "FHYBYE7SXDA3DWEJZSYYRO2HFCK42R7N",
+        "baseline_sha1": "RW7ZODPRSIROZEL5JOV2ONP63ASWL7GQ",
+        "ends_at": 1823734970,
+        "stake": "50000000000000000",
+        "amount": "0",
+        "state": "broken",
+        "broken_by": "20260415154841",
+        "challenges": [
+          {
+            "ts": "20260415154841",
+            "digest": "ZTUGQZLDSSSULNYXA274RYDIKF6NJFB6",
+            "status": 200,
+            "how": "llm",
+            "sha1": "ZTUGQZLDSSSULNYXA274RYDIKF6NJFB6",
+            "verdict": "CHANGED",
+            "broken": true,
+            "quote": "For each user, there is one fee tier across all assets, including perps, HIP-3 perps, and spot. When growth mode is activated for an HIP-3 perp, protocol fees, rebates, volume contributions, and L1 user rate limit contributions are reduced by 90%.",
+            "by": "0xb7739552521Ab6CC59E078F7893DBC3F9B0497e5"
+          }
+        ]
+      }
+    },
+    {
+      "label": "assistance-fund-quorum",
+      "id": 2,
+      "txs": [
+        {
+          "fn": "post",
+          "args": [
+            "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+            "The assistance fund requires validator quorum to use in special situations.",
+            "20251027063256",
+            "1823734970",
+            "50000000000000000"
+          ],
+          "ok": true,
+          "hash": "0xdc3882829f324855bb48b6ca6e7ae447486c29efae7e921404d4e7c591533113",
+          "votes": [
+            "AGREE",
+            "IDLE",
+            "AGREE",
+            "IDLE",
+            "AGREE"
+          ],
+          "returned": "{\"baseline_digest\":\"FHYBYE7SXDA3DWEJZSYYRO2HFCK42R7N\"\"baseline_sha1\":\"RW7ZODPRSIROZEL5JOV2ONP63ASWL7GQ\"\"ends_at\":1823734970\"id\":2}"
+        },
+        {
+          "fn": "challenge",
+          "args": [
+            "2",
+            "20261206093407"
+          ],
+          "ok": true,
+          "hash": "0xde557ff3eb3513111a6d4bd547375dab8a41c62baafc9f1b3c7213f617043306",
+          "votes": [
+            "AGREE",
+            "IDLE",
+            "AGREE",
+            "IDLE",
+            "AGREE"
+          ],
+          "returned": "{\"broken\":true\"capture\":\"20261206093407\"\"how\":\"llm\"\"id\":2\"paid_to_challenger\":550000000000000000\"quote\":\"\"\"state\":\"broken\"\"verdict\":\"REMOVED\"}"
+        }
+      ],
+      "done": 2,
+      "bond": {
+        "id": 2,
+        "issuer": "0x02BEcd35A0fb8213ddbABf0a237A9783Dea90FDD",
+        "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+        "clause": "The assistance fund requires validator quorum to use in special situations.",
+        "context": "beneficiaries of fees. On Hyperliquid, fees are entirely directed to the community (HLP, the assistance fund, and spot deployers). Spot deployers may choose to keep up to 50% of trading fees generated by their token. For security, the assistance fund holds a majority of its assets in HYPE, which is the most liquid native asset on the Hyperliquid L1. The assistance fund uses the system address 0xfefefefefefefefefefefefefefefefefefefefe which operates entirely onchain as part of the L1 execution. The assistance fund requires validator quorum to use in special situations.\nStaking linking\nA \"staking user\" and a \"trading user\" can be linked so that the staking user's HYPE staked can be attributed to the trading user's fees. A few important points to note:\nThe staking user will be able to unilaterally control the trading user. In particular, linking to a specific staking user essentially gives them full control of funds in the trading account.\nLinking is permanent. Unlinking is not supported.\nThe staking user will not receive any staking-related fee discount after ",
+        "baseline_ts": "20251027063256",
+        "baseline_digest": "FHYBYE7SXDA3DWEJZSYYRO2HFCK42R7N",
+        "baseline_sha1": "RW7ZODPRSIROZEL5JOV2ONP63ASWL7GQ",
+        "ends_at": 1823734970,
+        "stake": "50000000000000000",
+        "amount": "0",
+        "state": "broken",
+        "broken_by": "20261206093407",
+        "challenges": [
+          {
+            "ts": "20261206093407",
+            "digest": "OWNOFQ66JC75R4DVKCHIULXT7NGLGRBU",
+            "status": 200,
+            "how": "llm",
+            "sha1": "ZPZC3JLI3YKBTHKTW3XQ4ZIZ3Y54JISH",
+            "verdict": "REMOVED",
+            "broken": true,
+            "quote": "",
+            "by": "0xb7739552521Ab6CC59E078F7893DBC3F9B0497e5"
+          }
+        ]
+      }
+    },
+    {
+      "label": "outcome-fees",
+      "id": 3,
+      "txs": [
+        {
+          "fn": "post",
+          "args": [
+            "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+            "Outcome token trading only charges fees when closing or settling, not when opening outcome positions.",
+            "20260415154841",
+            "1823734970",
+            "50000000000000000"
+          ],
+          "ok": true,
+          "hash": "0x8fa3a94da10c2938d2545a4eb9d2daf478378a2f85c302c687e3fd55ab416a09",
+          "votes": [
+            "AGREE",
+            "AGREE",
+            "IDLE",
+            "AGREE",
+            "IDLE"
+          ],
+          "returned": "{\"baseline_digest\":\"ZTUGQZLDSSSULNYXA274RYDIKF6NJFB6\"\"baseline_sha1\":\"ZTUGQZLDSSSULNYXA274RYDIKF6NJFB6\"\"ends_at\":1823734970\"id\":3}"
+        },
+        {
+          "fn": "challenge",
+          "args": [
+            "3",
+            "20261206093407"
+          ],
+          "ok": true,
+          "hash": "0xf5a7697128ee5c338a3c2f840f10648ef25d8a2cda978e1e26dca20ff3d96d09",
+          "votes": [
+            "AGREE",
+            "IDLE",
+            "AGREE",
+            "IDLE",
+            "AGREE"
+          ],
+          "returned": "{\"broken\":false\"capture\":\"20261206093407\"\"how\":\"llm\"\"id\":3\"paid_to_challenger\":0\"quote\":\"Outcome trading only charges fees when closing or settling, not when opening outcome positions.\"\"state\":\"active\"\"verdict\":\"SAME\"}"
+        }
+      ],
+      "done": 2,
+      "bond": {
+        "id": 3,
+        "issuer": "0x02BEcd35A0fb8213ddbABf0a237A9783Dea90FDD",
+        "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+        "clause": "Outcome token trading only charges fees when closing or settling, not when opening outcome positions.",
+        "context": "ser essentially gives them full control of funds in the trading account.\n* Linking is permanent. Unlinking is not supported.\n* The staking user will not receive any staking-related fee discount after being linked.\n* Linking requires the trading user to send an action first, and then the staking user to finalize the link. See \"Link Staking\" at app.hyperliquid.xyz/portfolio for details.\n* No action is required if you plan to trade and stake from the same address.\n### Outcome Tokens (testnet only)\nOutcome token trading only charges fees when closing or settling, not when opening outcome positions.\n### Fee formula for developers\n```typescript\ntype Args =\n| {\ntype: \"spot\";\nisStablePair: boolean;\n}\n| {\ntype: \"perp\";\ndeployerFeeScale: number;\ngrowthMode: boolean;\n};\nfunction feeRates(\nfees: { makerRate: number; takerRate: number }, // fees from userFees info endpoint\nactiveReferralDiscount: number, // number from userFees info endpoint\nisAlignedQuoteToken: boolean,\nargs: Args,\n) {\nconst scaleIfStablePair = args.type === \"spot\" && args.isStablePair ? 0.2 : 1;\nlet scaleIfHip3 = 1;\nlet growthMo",
+        "baseline_ts": "20260415154841",
+        "baseline_digest": "ZTUGQZLDSSSULNYXA274RYDIKF6NJFB6",
+        "baseline_sha1": "ZTUGQZLDSSSULNYXA274RYDIKF6NJFB6",
+        "ends_at": 1823734970,
+        "stake": "50000000000000000",
+        "amount": "500000000000000000",
+        "state": "active",
+        "broken_by": "",
+        "challenges": [
+          {
+            "ts": "20261206093407",
+            "digest": "OWNOFQ66JC75R4DVKCHIULXT7NGLGRBU",
+            "status": 200,
+            "how": "llm",
+            "sha1": "ZPZC3JLI3YKBTHKTW3XQ4ZIZ3Y54JISH",
+            "verdict": "SAME",
+            "broken": false,
+            "quote": "Outcome trading only charges fees when closing or settling, not when opening outcome positions.",
+            "by": "0xb7739552521Ab6CC59E078F7893DBC3F9B0497e5"
+          }
+        ]
+      }
+    },
+    {
+      "label": "rolling-14d",
+      "id": 4,
+      "txs": [
+        {
+          "fn": "post",
+          "args": [
+            "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+            "Fees are based on your rolling 14 day volume and are assessed at the end of each day in UTC.",
+            "20251027063256",
+            "1823734970",
+            "50000000000000000"
+          ],
+          "ok": true,
+          "hash": "0xd99a98c2a1efdd859d0e7392213fdf39f190517b10d3b859df3fdd48d60b50bb",
+          "votes": [
+            "IDLE",
+            "IDLE",
+            "AGREE",
+            "AGREE",
+            "AGREE"
+          ],
+          "returned": "{\"baseline_digest\":\"FHYBYE7SXDA3DWEJZSYYRO2HFCK42R7N\"\"baseline_sha1\":\"RW7ZODPRSIROZEL5JOV2ONP63ASWL7GQ\"\"ends_at\":1823734970\"id\":4}"
+        },
+        {
+          "fn": "challenge",
+          "args": [
+            "4",
+            "20261206093407"
+          ],
+          "ok": true,
+          "hash": "0x184083396063578575c921b51d4b17b504d5e7a2c09767e34001785a73208854",
+          "votes": [
+            "AGREE",
+            "IDLE",
+            "AGREE",
+            "IDLE",
+            "AGREE"
+          ],
+          "returned": "{\"broken\":false\"capture\":\"20261206093407\"\"how\":\"code\"\"id\":4\"paid_to_challenger\":0\"quote\":\"\"\"state\":\"active\"\"verdict\":\"SAME\"}"
+        },
+        {
+          "fn": "challenge",
+          "args": [
+            "4",
+            "20261206093407"
+          ],
+          "ok": false,
+          "hash": "0x18c95147ec98c17ecf4ae2ef7d8e4829d4ed88b99507216dfaf99923f6fda09b",
+          "votes": [
+            "AGREE",
+            "IDLE",
+            "AGREE",
+            "IDLE",
+            "AGREE"
+          ],
+          "code": "ERROR",
+          "message": "[EXPECTED] this capture was already examined"
+        }
+      ],
+      "done": 3,
+      "bond": {
+        "id": 4,
+        "issuer": "0x02BEcd35A0fb8213ddbABf0a237A9783Dea90FDD",
+        "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+        "clause": "Fees are based on your rolling 14 day volume and are assessed at the end of each day in UTC.",
+        "context": "ers\nFees\nBuilder codes\nOrder book\nOrder types\nTake profit and stop loss orders (TP/SL)\nMargining\nLiquidations\nEntry price and pnl\nFunding\nMiscellaneous UI\nAuto-deleveraging\nRobust price indices\nSelf-trade prevention\nPortfolio graphs\nHyperps\nMarket making\nValidators\nReferrals\nPoints\nHistorical data\nRisks\nBug bounty program\nAudits\nBrand kit\nFor developers\nAPI\nHyperEVM\nNodes\nPowered by GitBook\nOn this page\nPerps fee tiers\nSpot fee tiers\nStaking tiers\nMaker rebates\nStaking linking\nCopy\nTrading\nFees\nFees are based on your rolling 14 day volume and are assessed at the end of each day in UTC. Sub-account volume counts toward the master account and all sub-accounts share the same fee tier. Vault volume is treated separately from the master account. Referral rewards apply for a user's first $1B in volume and referral discounts apply for a user's first $25M in volume.\nMaker rebates are paid out continuously on each trade directly to the trading wallet. Users can claim referral rewards from the Referrals page.\nThere are separate fee schedules for perps vs spot. Perps and spot volume wil",
+        "baseline_ts": "20251027063256",
+        "baseline_digest": "FHYBYE7SXDA3DWEJZSYYRO2HFCK42R7N",
+        "baseline_sha1": "RW7ZODPRSIROZEL5JOV2ONP63ASWL7GQ",
+        "ends_at": 1823734970,
+        "stake": "50000000000000000",
+        "amount": "500000000000000000",
+        "state": "active",
+        "broken_by": "",
+        "challenges": [
+          {
+            "ts": "20261206093407",
+            "digest": "OWNOFQ66JC75R4DVKCHIULXT7NGLGRBU",
+            "status": 200,
+            "how": "code",
+            "sha1": "ZPZC3JLI3YKBTHKTW3XQ4ZIZ3Y54JISH",
+            "verdict": "SAME",
+            "broken": false,
+            "quote": "",
+            "by": "0xb7739552521Ab6CC59E078F7893DBC3F9B0497e5"
+          }
+        ]
+      }
+    }
+  ],
+  "latest": "20261206093407"
+}

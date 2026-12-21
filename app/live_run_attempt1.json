@@ -1,0 +1,36 @@
+{
+  "network": "studionet",
+  "contract": "0xAa0C15b776901C44d56bfcca11734c2864BF4808",
+  "ends_at": 1823734864,
+  "rows": [
+    {
+      "label": "refused: not on the baseline",
+      "id": -1,
+      "txs": [
+        {
+          "fn": "post",
+          "args": [
+            "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+            "HIP-3 perps have 2x fees and the same rebates.",
+            "20261212143109",
+            "1823734864",
+            "50000000000000000"
+          ],
+          "ok": false,
+          "hash": "0xff645709d59abe99d7f37d3d92435e4ecb5585c47bcd356416da7afb9667c1c9",
+          "votes": [
+            "AGREE",
+            "AGREE",
+            "IDLE",
+            "AGREE",
+            "IDLE"
+          ],
+          "code": "ERROR",
+          "message": "[EXPECTED] the archive has no capture of this URL at 20261212143109"
+        }
+      ],
+      "done": 1
+    }
+  ],
+  "latest": "20261212143109"
+}

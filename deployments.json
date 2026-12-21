@@ -1,0 +1,6 @@
+{
+  "network": "studionet",
+  "deployments": [
+    {"name": "ClauseBond (app)", "address": "0xAa0C15b776901C44d56bfcca11734c2864BF4808", "source": "contracts/clause_bond.py"}
+  ]
+}
