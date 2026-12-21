@@ -1,0 +1,10 @@
+{
+  "name": "clause-bond",
+  "version": "1.0.0",
+  "description": "A GenLayer bond on one sentence of a docs page, judged from Wayback Machine captures",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "genlayer-js": "^2.2.0"
+  }
+}
